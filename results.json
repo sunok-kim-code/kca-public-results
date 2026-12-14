@@ -996,5 +996,5842 @@
         "ref": null
       }
     ]
+  },
+  "27098281427073ae87bc88ca2c1549f34defe325a735b4ebecde69e9b1f6a2f7": {
+    "id": "27098281427073ae87bc88ca2c1549f34defe325a735b4ebecde69e9b1f6a2f7",
+    "competition": "2025 부천시치어리딩대회 (11월 · 25.11.15) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 액션 (9명)",
+    "score": 81.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 6.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 10.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "d5596d8f2036a0568e577c185c1b15a0c72490d7735a44afa52161641ea08f52": {
+    "id": "d5596d8f2036a0568e577c185c1b15a0c72490d7735a44afa52161641ea08f52",
+    "competition": "2025 부천시치어리딩대회 (11월 · 25.11.15) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 액션 (10명)",
+    "score": 84.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 8.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.6,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.0,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "5cd3a00cc766838da89459fe540f9e97172eb2875f29bb32642a7b96b5adfcb0": {
+    "id": "5cd3a00cc766838da89459fe540f9e97172eb2875f29bb32642a7b96b5adfcb0",
+    "competition": "2025 부천시치어리딩대회 (11월 · 25.11.15) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 팜 (팀)",
+    "team": "엔젤킹 팜 (4명)",
+    "score": 76.9,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "팜의 수행력",
+        "score": 8.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 8.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 6.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 8.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 5.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 8.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 6.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.5,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "38a8a8789e686479155baf216dd6d40d64ca1f58e22dbe40ab429ccde84dc15a": {
+    "id": "38a8a8789e686479155baf216dd6d40d64ca1f58e22dbe40ab429ccde84dc15a",
+    "competition": "2025 부천시치어리딩대회 (11월 · 25.11.15) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 팜 (팀)",
+    "team": "엔젤킹 팜 (7명)",
+    "score": 75.8,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "팜의 수행력",
+        "score": 7.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 7.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 6.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 8.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 6.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.9,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "19f82bfcfde76efd5f1da0b4ea0379012cf50efa1ce10fff07ec7c9d6ec8ad51": {
+    "id": "19f82bfcfde76efd5f1da0b4ea0379012cf50efa1ce10fff07ec7c9d6ec8ad51",
+    "competition": "2025 부천시치어리딩대회 (7월 · 25.07.19) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 힙합 (팀)",
+    "team": "엔젤킹 힙합 (4명)",
+    "score": 80.3,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "힙합 스타일의 수행력",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 8.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 8.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 6.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.6,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "59489e38e0925fc22b1ac4486dcc7db8cfa013f45c14496f14479c3b89a78b25": {
+    "id": "59489e38e0925fc22b1ac4486dcc7db8cfa013f45c14496f14479c3b89a78b25",
+    "competition": "2025 부천시치어리딩대회 (7월 · 25.07.19) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 액션 (7명)",
+    "score": 85.1,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.6,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.4,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 7.3,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      }
+    ]
+  },
+  "935af98a39af33efe063f5c8367fc0cd15bdc06e223b23064fa638f274045c86": {
+    "id": "935af98a39af33efe063f5c8367fc0cd15bdc06e223b23064fa638f274045c86",
+    "competition": "2025 부천시치어리딩대회 (7월 · 25.07.19) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 1",
+    "team": "엔젤킹 액션 (4명)",
+    "score": 74.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 15.0,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 11.8,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 6.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 7.8,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "74c621acb1fe87e3c7badaecfc9fa7d5cca36ba51f1e96c4aca5e469c225578c": {
+    "id": "74c621acb1fe87e3c7badaecfc9fa7d5cca36ba51f1e96c4aca5e469c225578c",
+    "competition": "2025 부천시치어리딩대회 (7월 · 25.07.19) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "엔젤킹 싱글 (1명)",
+    "score": 69.6,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 15.3,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 17.4,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 10.0,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 12.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 10.5,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "e397806e092cf6899e4263d245d60c6045bf2729b8c3c242084c6dcb168a0432": {
+    "id": "e397806e092cf6899e4263d245d60c6045bf2729b8c3c242084c6dcb168a0432",
+    "competition": "2025 부천시치어리딩대회 (7월 · 25.07.19) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 액션 (11명)",
+    "score": 87.4,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.2,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.4,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.2,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "1ef1daf03e1ede43b342ab991045a063b397c12e30b55ab59ce7f8be9a3f4e5e": {
+    "id": "1ef1daf03e1ede43b342ab991045a063b397c12e30b55ab59ce7f8be9a3f4e5e",
+    "competition": "2025 부천시치어리딩대회 (7월 · 25.07.19) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 액션 (10명)",
+    "score": 78.6,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.2,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.6,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.0,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "e0b9597b6ecc0fa82ef2b383637e3a88281bf105868afc56b459409cc5d9fd5b": {
+    "id": "e0b9597b6ecc0fa82ef2b383637e3a88281bf105868afc56b459409cc5d9fd5b",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 (팀)",
+    "team": "알케인 · 팀치어",
+    "score": 85.3,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "치어",
+        "label": "치어의 구성과 호응",
+        "score": 3.1,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "치어",
+        "label": "치어 도구·기술의 실행",
+        "score": 3.9,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "파트너 스턴트",
+        "label": "기술의 실행",
+        "score": 12.4,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "파트너 스턴트",
+        "label": "기술 난이도",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "피라미드",
+        "label": "기술의 실행",
+        "score": 12.1,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "피라미드",
+        "label": "기술 난이도",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "바스켓 토스",
+        "label": "기술의 실행",
+        "score": 7.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "바스켓 토스",
+        "label": "기술의 난이도",
+        "score": 5.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "텀블링",
+        "label": "그룹 텀블링 수, 난이도",
+        "score": 5.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "텀블링",
+        "label": "기술의 정확성, 일치성",
+        "score": 4.7,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "루틴변화",
+        "label": "루틴 구성",
+        "score": 4.4,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "전체적 표현",
+        "label": "전체적 느낌",
+        "score": 3.5,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "전체적 표현",
+        "label": "음악, 안무",
+        "score": 3.5,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "7db34a066701533f43458f4595b61d7700beb7b89d0d70e88019eec25981b600": {
+    "id": "7db34a066701533f43458f4595b61d7700beb7b89d0d70e88019eec25981b600",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "레브 · 그룹스턴트1",
+    "score": 78.8,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 26.0,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 17.0,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 17.5,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 12.9,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.1,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.3,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "7cc575cfe19f3abb281f08288d72ea0e3643b25dc8357367f294f3a79281b9b2": {
+    "id": "7cc575cfe19f3abb281f08288d72ea0e3643b25dc8357367f294f3a79281b9b2",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "별하 · 그룹스턴트1",
+    "score": 76.5,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 24.1,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 18.2,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 15.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 13.2,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.1,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "da6dd7005a39064436c173984468405d3ebb815caed6c13b5f1e7386afe8950d": {
+    "id": "da6dd7005a39064436c173984468405d3ebb815caed6c13b5f1e7386afe8950d",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "알케인주니어 · 그룹스턴트",
+    "score": 73.1,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 23.0,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 16.4,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 15.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 11.5,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.4,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.9,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "f11734bbe23446dbc23c85de5b4a2ffc0ce3232aadcbb8e5038ac620ffab3d71": {
+    "id": "f11734bbe23446dbc23c85de5b4a2ffc0ce3232aadcbb8e5038ac620ffab3d71",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "레브 · 그룹스턴트2",
+    "score": 86.2,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 24.9,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 25.0,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 15.6,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 15.0,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.3,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.4,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "ed1ab3227a228ac285cd140a70a0c64c5325460113fc17340bb3ac327ae329e1": {
+    "id": "ed1ab3227a228ac285cd140a70a0c64c5325460113fc17340bb3ac327ae329e1",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "별하 · 그룹스턴트2",
+    "score": 72.0,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 27.0,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 12.5,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 18.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 8.6,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.1,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.6,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "f9b5cfcb641f082b3339ce3a4ca418d0406b4d40094267a8abd59f06611fb566": {
+    "id": "f9b5cfcb641f082b3339ce3a4ca418d0406b4d40094267a8abd59f06611fb566",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "알케인 · 그룹스턴트",
+    "score": 76.7,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 25.3,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 17.9,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 16.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 11.4,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.2,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "841170523b109ad5092650c8d36ec97efec322d980399686033b1304373e105a": {
+    "id": "841170523b109ad5092650c8d36ec97efec322d980399686033b1304373e105a",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "퍼펙트P(마전중) · 그룹스턴트",
+    "score": 81.3,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 26.2,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 20.8,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 16.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 12.8,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 2.6,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.7,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "24411e128a3a236245d5c35dfc72ff184eb133b84de72731c9020ad10b7c5d95": {
+    "id": "24411e128a3a236245d5c35dfc72ff184eb133b84de72731c9020ad10b7c5d95",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 비너스 · 액션",
+    "score": 85.1,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.7,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.5,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.7,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "295c73ebc73f38b2e579d862cd153f1ee8c7685fb1877097d688fd75355c88cd": {
+    "id": "295c73ebc73f38b2e579d862cd153f1ee8c7685fb1877097d688fd75355c88cd",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 (팀)",
+    "team": "부천초 · 팀치어",
+    "score": 81.8,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "치어",
+        "label": "치어의 구성과 호응",
+        "score": 3.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "치어",
+        "label": "치어 도구·기술의 실행",
+        "score": 4.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "파트너 스턴트",
+        "label": "기술의 실행",
+        "score": 12.4,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "파트너 스턴트",
+        "label": "기술 난이도",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "피라미드",
+        "label": "기술의 실행",
+        "score": 13.1,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "피라미드",
+        "label": "기술 난이도",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "바스켓 토스",
+        "label": "기술의 실행",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "바스켓 토스",
+        "label": "기술의 난이도",
+        "score": 5.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "텀블링",
+        "label": "그룹 텀블링 수, 난이도",
+        "score": 2.3,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "텀블링",
+        "label": "기술의 정확성, 일치성",
+        "score": 3.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "루틴변화",
+        "label": "루틴 구성",
+        "score": 3.8,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "전체적 표현",
+        "label": "전체적 느낌",
+        "score": 3.3,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "전체적 표현",
+        "label": "음악, 안무",
+        "score": 2.1,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "32edda0c5a13840bdb0cebadc941e58ded2eeb0507b45913a09732ef054c807b": {
+    "id": "32edda0c5a13840bdb0cebadc941e58ded2eeb0507b45913a09732ef054c807b",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "치어홀릭 · 액션",
+    "score": 82.8,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.8,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.6,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.3,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "78ac4df76ba428701522f07a8945645878a7cc55ed0796ce9fa62f9092c8139e": {
+    "id": "78ac4df76ba428701522f07a8945645878a7cc55ed0796ce9fa62f9092c8139e",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "별하(부천대) · 액션",
+    "score": 83.6,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.6,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 6.6,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 6.6,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      }
+    ]
+  },
+  "542496ba10546f551a93d004cae469feb2855a2f6baa669325777bdcb33ad9ba": {
+    "id": "542496ba10546f551a93d004cae469feb2855a2f6baa669325777bdcb33ad9ba",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "커플리온스(인천대) · 액션",
+    "score": 89.2,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 10.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.6,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.7,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "8a699aab5a5c24938701897d61019409aaa73c418c3513005796953d4d7da412": {
+    "id": "8a699aab5a5c24938701897d61019409aaa73c418c3513005796953d4d7da412",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "알케인 · 액션",
+    "score": 85.2,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.7,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 5.8,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 5.7,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      }
+    ]
+  },
+  "38e4e65bf8ef06af3ae137d6e8bea67ff99a212b5e739a79d0bd7b5953d6382c": {
+    "id": "38e4e65bf8ef06af3ae137d6e8bea67ff99a212b5e739a79d0bd7b5953d6382c",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "레브 · 액션",
+    "score": 84.5,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 10.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.7,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 7.9,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "96b8129be2fb946e7c67429feb8b3ec9e465e00f45ba5b4cf5840e77ffeb28b2": {
+    "id": "96b8129be2fb946e7c67429feb8b3ec9e465e00f45ba5b4cf5840e77ffeb28b2",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "퍼펙트블루(마전중) · 액션",
+    "score": 79.6,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 6.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 10.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.7,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.4,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "bbc72c971ec3aaf9ebb1484b88ec14ac15c09cc4fbb2a3fbd7770f6429913c01": {
+    "id": "bbc72c971ec3aaf9ebb1484b88ec14ac15c09cc4fbb2a3fbd7770f6429913c01",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "아이리스(소명여중) · 액션",
+    "score": 80.0,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.8,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.7,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.3,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "ff5dbf6c2e208269667eeaa89daeb21f2903960229a928eb883c80ec62550c9d": {
+    "id": "ff5dbf6c2e208269667eeaa89daeb21f2903960229a928eb883c80ec62550c9d",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "퍼펙트(마전중) · 액션",
+    "score": 84.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 10.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.6,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.0,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "574a6f7f55883f91a274aea7e823f7a87995066004a119230a81fd96084f632e": {
+    "id": "574a6f7f55883f91a274aea7e823f7a87995066004a119230a81fd96084f632e",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 · 액션",
+    "score": 80.7,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.4,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.0,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.6,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "4d2d977abfae745feb3db4be7fb7bb98b38c52ebc626ac769afefedd0fa0bb7f": {
+    "id": "4d2d977abfae745feb3db4be7fb7bb98b38c52ebc626ac769afefedd0fa0bb7f",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 헤라 · 액션",
+    "score": 88.6,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 10.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "647c51949218956decbc56f8c12ce65a9f5174f631c0180e9e65cf2430bbe5bd": {
+    "id": "647c51949218956decbc56f8c12ce65a9f5174f631c0180e9e65cf2430bbe5bd",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "알케인주니어 · 액션",
+    "score": 91.4,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.6,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "08cf3591ff57fe1cff039b0c355c57f5d5707fa8f1610a2ba6106bce7dea765e": {
+    "id": "08cf3591ff57fe1cff039b0c355c57f5d5707fa8f1610a2ba6106bce7dea765e",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 아테나 · 액션",
+    "score": 83.5,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.8,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "2c6f497896dd9e3b00f9f84b64956e7ac3a41dd8ddf0c22ff829148fc0702be6": {
+    "id": "2c6f497896dd9e3b00f9f84b64956e7ac3a41dd8ddf0c22ff829148fc0702be6",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "알케인에이블 · 액션",
+    "score": 90.0,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 10.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "890a650c885be750e68f25d74ba2d87b0913404a4d6d8bc2769823d21d30c2d3": {
+    "id": "890a650c885be750e68f25d74ba2d87b0913404a4d6d8bc2769823d21d30c2d3",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "알케인스카이 · 액션",
+    "score": 86.8,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.6,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "4b110ac235c609a39d4b41b8c1c4a6bd041db4a5463e05a149216daf16f2fe50": {
+    "id": "4b110ac235c609a39d4b41b8c1c4a6bd041db4a5463e05a149216daf16f2fe50",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 데메테르 · 액션",
+    "score": 84.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.2,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.2,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.7,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "3aaaef0746444dc4eda217bdf45d7992c8d066316df0cecc3ea51dd3e6823560": {
+    "id": "3aaaef0746444dc4eda217bdf45d7992c8d066316df0cecc3ea51dd3e6823560",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 힙합 (팀)",
+    "team": "알케인블루벨 · 힙합",
+    "score": 66.9,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "힙합 스타일의 수행력",
+        "score": 6.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 4.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 7.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 5.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.4,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "759bfa0c25bb72a90d698d2bdbc3fcd2716156c275769d9270117041d0af6f14": {
+    "id": "759bfa0c25bb72a90d698d2bdbc3fcd2716156c275769d9270117041d0af6f14",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 힙합 (팀)",
+    "team": "인피니티 · 힙합",
+    "score": 79.6,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "힙합 스타일의 수행력",
+        "score": 6.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 8.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 6.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.7,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "ffbe3dfd0c7ba7c89e85f2b368cf9929342c30b353a5f35ee785e41b02d72b40": {
+    "id": "ffbe3dfd0c7ba7c89e85f2b368cf9929342c30b353a5f35ee785e41b02d72b40",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 힙합 (팀)",
+    "team": "블루벨 · 힙합",
+    "score": 79.4,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "힙합 스타일의 수행력",
+        "score": 6.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 8.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 8.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 7.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 6.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.7,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "f4f81eedbb4fc03d5483abda84858caa0436fd15ffe0d238df3988fe5b874e69": {
+    "id": "f4f81eedbb4fc03d5483abda84858caa0436fd15ffe0d238df3988fe5b874e69",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "임혜미 · 싱글",
+    "score": 69.2,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 14.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 17.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 11.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 11.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 11.2,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "43dad457ec91fde6f2f4f8db1e062cc1a9348c9c2f26e6a04213313e75660c50": {
+    "id": "43dad457ec91fde6f2f4f8db1e062cc1a9348c9c2f26e6a04213313e75660c50",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "윤세은 · 싱글",
+    "score": 68.5,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 15.5,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 16.4,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 13.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 9.5,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.8,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 3.5,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "c9a876137240f4c934faec1531f68cc8b67e1a443e42aa7eb75dfe1c57f0b473": {
+    "id": "c9a876137240f4c934faec1531f68cc8b67e1a443e42aa7eb75dfe1c57f0b473",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "박소율 · 싱글",
+    "score": 68.3,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 15.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 14.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 16.1,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 10.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 7.9,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "e8a127b402e396239473bdeb30a7d09379111118104af358118212768b41774b": {
+    "id": "e8a127b402e396239473bdeb30a7d09379111118104af358118212768b41774b",
+    "competition": "2023년 부천시 협회장배 (11월 · 23.11.25) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "박라율 · 싱글",
+    "score": 69.9,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 15.0,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 16.7,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 13.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 10.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 10.0,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "04fbab5ebe7c1628573cdb0bca192247f266635139fd4ac59d4bb30173512bb0": {
+    "id": "04fbab5ebe7c1628573cdb0bca192247f266635139fd4ac59d4bb30173512bb0",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "더블그룹스턴트",
+    "team": "레브지니 · 더블스턴트",
+    "score": 83.9,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 22.6,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 25.0,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 13.5,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 15.0,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.6,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      }
+    ]
+  },
+  "a2502e80e2cf9e6ba76f4d58b4bf181e4be7cf618a78a0544e7e668b0eeeb968": {
+    "id": "a2502e80e2cf9e6ba76f4d58b4bf181e4be7cf618a78a0544e7e668b0eeeb968",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "알케인 · 그룹스턴트",
+    "score": 83.7,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 23.9,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 25.0,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 15.7,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 13.9,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.2,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "cb7008c0515b4e22505470c25ca7326780948043740706f2b5650be40197cafa": {
+    "id": "cb7008c0515b4e22505470c25ca7326780948043740706f2b5650be40197cafa",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "Perfect(마전중) · 그룹스턴트",
+    "score": 81.6,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 26.9,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 19.1,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 15.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 14.0,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.5,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.9,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "b1bec4322928e5f72067d94f4dac051a3848f1b6f1757fca56d4bc32665caa4a": {
+    "id": "b1bec4322928e5f72067d94f4dac051a3848f1b6f1757fca56d4bc32665caa4a",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "알케인주니어 · 그룹스턴트",
+    "score": 78.5,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 24.1,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 20.1,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 14.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 14.1,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 3.4,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 2.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "01f114b1a7ae8e9d513bae8d2cae27d71c6bbd55a49f8bb6b7d892b343d03fff": {
+    "id": "01f114b1a7ae8e9d513bae8d2cae27d71c6bbd55a49f8bb6b7d892b343d03fff",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "엔젤킹 · 팜싱글",
+    "score": 79.2,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 15.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 17.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 11.7,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 20.0,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 10.4,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "c6bed91c283d4a21425772ab002f72a2695089909f388578ebe90cc8be0304cc": {
+    "id": "c6bed91c283d4a21425772ab002f72a2695089909f388578ebe90cc8be0304cc",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 더블 (팜·힙합·재즈)",
+    "team": "엔젤킹 골드 · 팜더블",
+    "score": 71.5,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "종목에 맞는 스타일의 수행도",
+        "score": 6.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "전체적인 움직임의 수행",
+        "score": 6.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "종목 내 기술 및 움직임의 수행",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 수행 완성도",
+        "score": 8.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "동시수행",
+        "label": "일치성",
+        "score": 6.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악",
+        "score": 4.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "무대구성",
+        "score": 8.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡함(다양성)",
+        "score": 5.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "기술의 난이도",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 2.7,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": null,
+        "max": 5,
+        "ref": true,
+        "basis": "연령 적합성을 평가할 가사·의상 근거가 부족합니다."
+      }
+    ]
+  },
+  "f657782f10899c7429f2e9f596b0d54fc7f1b709778a8a1253c38f4acbc76f2c": {
+    "id": "f657782f10899c7429f2e9f596b0d54fc7f1b709778a8a1253c38f4acbc76f2c",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "치어홀릭 · 액션",
+    "score": 85.5,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 6.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.4,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.2,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "96d42f0079abc0f81be46b924fb5c98cb95586696a046cd7393837ff477406fa": {
+    "id": "96d42f0079abc0f81be46b924fb5c98cb95586696a046cd7393837ff477406fa",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "아델리오 · 액션",
+    "score": 79.8,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 5.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.8,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.7,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.8,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "3a1feff014daaecc8c03600f366577fec8026e8b6c6fcd6449cf7bb352d8da77": {
+    "id": "3a1feff014daaecc8c03600f366577fec8026e8b6c6fcd6449cf7bb352d8da77",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "화랑(가톨릭대) · 액션",
+    "score": 85.0,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.4,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.2,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.7,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "3b9b4941d5ddb1a9a941a85e02ffab246eea34c3032ba82e5b9056e884b34803": {
+    "id": "3b9b4941d5ddb1a9a941a85e02ffab246eea34c3032ba82e5b9056e884b34803",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "레브 · 액션",
+    "score": 82.5,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.4,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.0,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 7.0,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      }
+    ]
+  },
+  "fd7352c0a73642d06b9930d12276d17cff50a17e6735ff9830d045ac891ae528": {
+    "id": "fd7352c0a73642d06b9930d12276d17cff50a17e6735ff9830d045ac891ae528",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "알케인주니어 · 액션",
+    "score": 81.8,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.4,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.2,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.7,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "f5a08e05b8e4eb67c65f3cd5f5bf00a73b25e5232152a9f5f0f088f905d617da": {
+    "id": "f5a08e05b8e4eb67c65f3cd5f5bf00a73b25e5232152a9f5f0f088f905d617da",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 · 액션",
+    "score": 76.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 5.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 10.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.3,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 7.2,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      }
+    ]
+  },
+  "7a70058139d0bc2183cde9f880c8783c745d69f0cbc21c73d2e159edae195382": {
+    "id": "7a70058139d0bc2183cde9f880c8783c745d69f0cbc21c73d2e159edae195382",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 오메가 · 액션",
+    "score": 83.0,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.6,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.7,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.1,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "f9f1504f3c83d7063c2fb0f2d161b94bcee72a06fc266d9cc760bdcd340300b6": {
+    "id": "f9f1504f3c83d7063c2fb0f2d161b94bcee72a06fc266d9cc760bdcd340300b6",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "아이리스(소명여중) · 액션",
+    "score": 86.1,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.8,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.8,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      }
+    ]
+  },
+  "90b8495b56ca60e1ae92dca737042e734883ea2ee3fddf2bbb6a7aeec35053d2": {
+    "id": "90b8495b56ca60e1ae92dca737042e734883ea2ee3fddf2bbb6a7aeec35053d2",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 헤라 · 액션",
+    "score": 83.5,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.2,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.0,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.3,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "e5d952ec08f22965920155a777e1fa3ae23a96c769afb47ec8a01c76b84c434d": {
+    "id": "e5d952ec08f22965920155a777e1fa3ae23a96c769afb47ec8a01c76b84c434d",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "소명(소명여중) · 액션",
+    "score": 82.6,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 8.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.1,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.2,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "f93062073d02526621690e673f1d5de87252827b1004b74284913a46254afe58": {
+    "id": "f93062073d02526621690e673f1d5de87252827b1004b74284913a46254afe58",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "알케인에이블 · 액션",
+    "score": 88.4,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.2,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "a72d5e3f3d523a7e0662142545af829cf7940a7ebe2d349f18bb65c35e22678b": {
+    "id": "a72d5e3f3d523a7e0662142545af829cf7940a7ebe2d349f18bb65c35e22678b",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 알파 · 액션",
+    "score": 80.2,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 8.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.2,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.6,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      }
+    ]
+  },
+  "e2d1b85c85bf6b812cf62a3386c4bacdf35ffcf9ca710c2263ebe439cb46d882": {
+    "id": "e2d1b85c85bf6b812cf62a3386c4bacdf35ffcf9ca710c2263ebe439cb46d882",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 블루 · 액션",
+    "score": 83.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.2,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.5,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.7,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "e3b5181e20b405e525c0681ed0105702ca2bf0dc9bc0ce81fb9cc28962d97b02": {
+    "id": "e3b5181e20b405e525c0681ed0105702ca2bf0dc9bc0ce81fb9cc28962d97b02",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 아테나 · 액션",
+    "score": 83.1,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.6,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.5,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "dc6a66847e8a35a1e9ccb2e5ffa41d9b7bb02c6c22a9849eb5631edf70c9a8c7": {
+    "id": "dc6a66847e8a35a1e9ccb2e5ffa41d9b7bb02c6c22a9849eb5631edf70c9a8c7",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "인피니티 데메테르 · 액션",
+    "score": 87.4,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.8,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.1,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.3,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "111f48720faae666321de2ee47993809bf6df6a1c81cbbfebbb12241d08b48a7": {
+    "id": "111f48720faae666321de2ee47993809bf6df6a1c81cbbfebbb12241d08b48a7",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 그린 · 액션",
+    "score": 85.4,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.4,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 8.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.2,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "8b195c16ad4d2e87ce348ef3592860c75dda3d2f2cc16ccb6cb56733359c5afe": {
+    "id": "8b195c16ad4d2e87ce348ef3592860c75dda3d2f2cc16ccb6cb56733359c5afe",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 옐로우 · 액션",
+    "score": 73.1,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 4.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 9.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.7,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.8,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "bf0287dea1ca5c5916a96b6df75dcac1b8becfb8aeb6e45a8057cef2d17a8f19": {
+    "id": "bf0287dea1ca5c5916a96b6df75dcac1b8becfb8aeb6e45a8057cef2d17a8f19",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "알케인스카이 · 액션",
+    "score": 82.5,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 9.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.2,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.1,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.4,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "46de088c7a09b02fc2752cf3d765f4822a715353ac15126bb2a3aff36d922c93": {
+    "id": "46de088c7a09b02fc2752cf3d765f4822a715353ac15126bb2a3aff36d922c93",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 레드 · 액션",
+    "score": 82.4,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 6.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 9.0,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 9.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 10.0,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "51dd209b093f8b61547920db1b26e7a019ee8c117630d0ac15b36502a065d2b4": {
+    "id": "51dd209b093f8b61547920db1b26e7a019ee8c117630d0ac15b36502a065d2b4",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "액션 치어 Level 2·3",
+    "team": "엔젤킹 화이트 · 액션",
+    "score": 72.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 8.6,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 6.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 8.1,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.6,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "f0b4c7f9cd1838ebfdc8a3b40ccb520a724152addd8d46bd17088e17031c921d": {
+    "id": "f0b4c7f9cd1838ebfdc8a3b40ccb520a724152addd8d46bd17088e17031c921d",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 더블 (팜·힙합·재즈)",
+    "team": "샤인걸스 · 힙합더블",
+    "score": 70.0,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "종목에 맞는 스타일의 수행도",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "전체적인 움직임의 수행",
+        "score": 7.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "종목 내 기술 및 움직임의 수행",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 수행 완성도",
+        "score": 8.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "동시수행",
+        "label": "일치성",
+        "score": 6.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악",
+        "score": 5.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "무대구성",
+        "score": 6.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡함(다양성)",
+        "score": 7.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "기술의 난이도",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.9,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "833d63fd2a1551354242243535ff32cfc8d256a4df3a950f6eed983884785397": {
+    "id": "833d63fd2a1551354242243535ff32cfc8d256a4df3a950f6eed983884785397",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 힙합 (팀)",
+    "team": "에이치원 · 힙합",
+    "score": 77.7,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "힙합 스타일의 수행력",
+        "score": 6.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 7.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 7.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 7.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 4.2,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "87828ef56dda68ea9deb57775347a485a2ea613fbe88aa2eda03332c3697bc95": {
+    "id": "87828ef56dda68ea9deb57775347a485a2ea613fbe88aa2eda03332c3697bc95",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 힙합 (팀)",
+    "team": "알케인블루벨 · 힙합",
+    "score": 72.9,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "힙합 스타일의 수행력",
+        "score": 6.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 6.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 8.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 9.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 6.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.8,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "9f88ea54aa0b867cfc538bbc241224e344cc5e6e8c906fcb2ee420e846be9fec": {
+    "id": "9f88ea54aa0b867cfc538bbc241224e344cc5e6e8c906fcb2ee420e846be9fec",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 더블 (팜·힙합·재즈)",
+    "team": "courageous girls · 힙합더블",
+    "score": 70.3,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "종목에 맞는 스타일의 수행도",
+        "score": 6.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "전체적인 움직임의 수행",
+        "score": 6.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "종목 내 기술 및 움직임의 수행",
+        "score": 6.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 수행 완성도",
+        "score": 8.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "동시수행",
+        "label": "일치성",
+        "score": 5.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악",
+        "score": 9.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "무대구성",
+        "score": 6.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡함(다양성)",
+        "score": 7.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "기술의 난이도",
+        "score": 6.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.9,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "33681e252a93b1ad56054018442f6e6701fce309bc0588bec5a5cd2d183e70a4": {
+    "id": "33681e252a93b1ad56054018442f6e6701fce309bc0588bec5a5cd2d183e70a4",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 더블 (팜·힙합·재즈)",
+    "team": "블루벨 · 힙합더블",
+    "score": 68.4,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "종목에 맞는 스타일의 수행도",
+        "score": 6.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "전체적인 움직임의 수행",
+        "score": 6.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "종목 내 기술 및 움직임의 수행",
+        "score": 7.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 수행 완성도",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "동시수행",
+        "label": "일치성",
+        "score": 8.8,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "무대구성",
+        "score": 5.7,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡함(다양성)",
+        "score": 6.1,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "기술의 난이도",
+        "score": 5.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 3.7,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "c1120c987d569f79563408c4b6c621bc9748d0ea1ea739047a0b9b42619cdf28": {
+    "id": "c1120c987d569f79563408c4b6c621bc9748d0ea1ea739047a0b9b42619cdf28",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "김소윤(에이치원댄스) · 스트릿싱글",
+    "score": 75.4,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 14.6,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 19.5,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 16.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 10.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 10.4,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "1baddba7d1b71368b65750eb378794b7428ccdf3891f1d412130169bff634cd1": {
+    "id": "1baddba7d1b71368b65750eb378794b7428ccdf3891f1d412130169bff634cd1",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "박준희(에이치원댄스) · 스트릿싱글",
+    "score": 62.9,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 15.0,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 15.9,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 11.5,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 8.1,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 9.3,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 4.2,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "9224cf8de1d80f07d31f78a00e3db9e2ef42de6bfa1a387ddb3ece6454c551a1": {
+    "id": "9224cf8de1d80f07d31f78a00e3db9e2ef42de6bfa1a387ddb3ece6454c551a1",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "서지민(에이치원댄스) · 스트릿싱글",
+    "score": 78.8,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 14.4,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 20.0,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 19.7,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 10.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 10.6,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "8e55bc511bfee0f6e6c94964d83f7c3792ff1e8f435ede8ca0e18f72730f8886": {
+    "id": "8e55bc511bfee0f6e6c94964d83f7c3792ff1e8f435ede8ca0e18f72730f8886",
+    "competition": "2023년 부천시 협회장배 (7월 · 23.07.22) · AI 재채점 (2026 기준)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "유지효(에이치원댄스) · 스트릿싱글",
+    "score": 70.2,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 14.4,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 18.5,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 14.2,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 11.4,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 8.2,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 5.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
   }
 }
