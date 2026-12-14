@@ -1,1 +1,47 @@
-{}
+{
+  "984974600e05fc662ffcf562e546c6453d7c50ed1e611ccf09a803b4ea930d1a": {
+    "id": "984974600e05fc662ffcf562e546c6453d7c50ed1e611ccf09a803b4ea930d1a",
+    "competition": "현장 Mac 연결 시험 (연습 경기)",
+    "division": "치어리딩 싱글",
+    "team": "게시 연결 검증팀",
+    "score": 42.9,
+    "scored_max": 75.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 11.4,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술의 난이도",
+        "score": 10.0,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술의 연결",
+        "score": 10.8,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "전체적인 느낌",
+        "label": "전체적인 느낌",
+        "score": null,
+        "max": 20,
+        "ref": true
+      },
+      {
+        "section": "전체적인 느낌",
+        "label": "음악, 안무",
+        "score": null,
+        "max": 5,
+        "ref": true
+      }
+    ]
+  }
+}
