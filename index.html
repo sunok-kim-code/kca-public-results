@@ -22,7 +22,7 @@ function render(){
    details.append(node('summary',row.team+' · '+(row.score==null?'총점 산출 보류':row.score.toFixed(1)+'점')));
    details.append(node('p','AI 환산 점수 · 측정 배점 '+(row.scored_max??0)+'점 기준'));
    const list=document.createElement('ul');
-   for(const item of row.items)list.append(node('li',[item.section,item.label].filter(Boolean).join(' · ')+' — '+(item.score==null?'판단 불가':item.score+' / '+item.max)+(item.ref?' (참고)':'')));
+   for(const item of row.items)list.append(node('li',[item.section,item.label].filter(Boolean).join(' · ')+' — '+(item.score==null?'판단 불가':item.score+' / '+item.max)+(item.ref?' (참고)':'')+(item.basis?' · '+item.basis:'')));
    details.append(list);main.append(details);
   }
  }
