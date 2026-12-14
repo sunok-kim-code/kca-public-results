@@ -45,5 +45,956 @@
         "basis": "AI 추정 근거 · 음악과 동작의 일치도"
       }
     ]
+  },
+  "7403974cf0b873fe44659bc98c2f1122b104dc540f700ff670ef34cdcb12ca73": {
+    "id": "7403974cf0b873fe44659bc98c2f1122b104dc540f700ff670ef34cdcb12ca73",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "치어리딩 (팀)",
+    "team": "검증 예시 · 치어리딩 (팀)",
+    "score": 79.5,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "치어",
+        "label": "치어의 구성과 호응",
+        "score": 4.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "치어",
+        "label": "치어 도구·기술의 실행",
+        "score": 4.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "파트너 스턴트",
+        "label": "기술의 실행",
+        "score": 11.9,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "파트너 스턴트",
+        "label": "기술 난이도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "피라미드",
+        "label": "기술의 실행",
+        "score": 11.9,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "피라미드",
+        "label": "기술 난이도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "바스켓 토스",
+        "label": "기술의 실행",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "바스켓 토스",
+        "label": "기술의 난이도",
+        "score": 4.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "텀블링",
+        "label": "그룹 텀블링 수, 난이도",
+        "score": 4.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "텀블링",
+        "label": "기술의 정확성, 일치성",
+        "score": 4.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "루틴변화",
+        "label": "루틴 구성",
+        "score": 4.0,
+        "max": 5,
+        "ref": null
+      },
+      {
+        "section": "전체적 표현",
+        "label": "전체적 느낌",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "전체적 표현",
+        "label": "음악, 안무",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "5a33b801f1a305c443b89d6f5235a415106b4db2123cdee8dc0c62a83f9c6a76": {
+    "id": "5a33b801f1a305c443b89d6f5235a415106b4db2123cdee8dc0c62a83f9c6a76",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "치어리딩 파트너 스턴트",
+    "team": "검증 예시 · 치어리딩 파트너 스턴트",
+    "score": 79.2,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 23.7,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 19.8,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 15.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 11.9,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "aa698b6db398242ef36434578a913cbcc2487fa70406a67a41173258d7c3a340": {
+    "id": "aa698b6db398242ef36434578a913cbcc2487fa70406a67a41173258d7c3a340",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "치어리딩 그룹 스턴트",
+    "team": "검증 예시 · 치어리딩 그룹 스턴트",
+    "score": 79.2,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 23.7,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 19.8,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 15.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 11.9,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "음악, 안무",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "a3778459bd9e66e4f47be9bf36279ed5e470bbd7fe2242543ca4c5ca6002923e": {
+    "id": "a3778459bd9e66e4f47be9bf36279ed5e470bbd7fe2242543ca4c5ca6002923e",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "더블그룹스턴트",
+    "team": "검증 예시 · 더블그룹스턴트",
+    "score": 79.2,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "스턴트",
+        "label": "기술의 실행",
+        "score": 23.7,
+        "max": 30,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "기술의 난이도",
+        "score": 19.8,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "스턴트",
+        "label": "스턴트의 자세 및 표현",
+        "score": 15.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "기술의 연결",
+        "score": 11.9,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "전체적인 퍼포먼스",
+        "label": "쇼맨십",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 음악과 동작의 일치도, 스턴트 연결"
+      }
+    ]
+  },
+  "f2dc900b74527e7eabfa953a3f3c11a41bed9c1e46fffa1b7a4e809995bfb886": {
+    "id": "f2dc900b74527e7eabfa953a3f3c11a41bed9c1e46fffa1b7a4e809995bfb886",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "치어리딩 싱글",
+    "team": "검증 예시 · 치어리딩 싱글",
+    "score": 79.2,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 19.8,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술의 난이도",
+        "score": 19.8,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술의 연결",
+        "score": 19.8,
+        "max": 25,
+        "ref": null
+      },
+      {
+        "section": "전체적인 느낌",
+        "label": "전체적인 느낌",
+        "score": 15.8,
+        "max": 20,
+        "ref": null,
+        "basis": "AI 추정 근거 · 팔 동작 변화, 하체 동작 변화, 쇼맨십 추정"
+      },
+      {
+        "section": "전체적인 느낌",
+        "label": "음악, 안무",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 음악과 동작의 일치도"
+      }
+    ]
+  },
+  "133fb0ae2ab8a844079c7a00540cbd4432b6cbb01b71a33433e812722e579f70": {
+    "id": "133fb0ae2ab8a844079c7a00540cbd4432b6cbb01b71a33433e812722e579f70",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "퍼포먼스 치어 팜 (팀)",
+    "team": "검증 예시 · 퍼포먼스 치어 팜 (팀)",
+    "score": 79.1,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "팜의 수행력",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 4.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "d731c1d9c48d6c4c039d3439de415154c1a06f63365e8fe6a042df0275ec0f58": {
+    "id": "d731c1d9c48d6c4c039d3439de415154c1a06f63365e8fe6a042df0275ec0f58",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "퍼포먼스 치어 힙합 (팀)",
+    "team": "검증 예시 · 퍼포먼스 치어 힙합 (팀)",
+    "score": 79.1,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "힙합 스타일의 수행력",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 4.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "c276fa6a20127ef2e2c63a172af782d90fa8568b6e5aac04d6dbd4adc8ea4ecb": {
+    "id": "c276fa6a20127ef2e2c63a172af782d90fa8568b6e5aac04d6dbd4adc8ea4ecb",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "퍼포먼스 치어 재즈 (팀)",
+    "team": "검증 예시 · 퍼포먼스 치어 재즈 (팀)",
+    "score": 79.1,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "재즈 스타일의 수행력",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임 수행의 정확도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "음악의 타이밍과 일치성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "움직임의 동일성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "루틴의 전개 방법 / 시각효과",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡성(다양성)",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 4.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "36df6c67affddd9e6b725042512e27e7e1d099289197644c10aac0bf8d4173af": {
+    "id": "36df6c67affddd9e6b725042512e27e7e1d099289197644c10aac0bf8d4173af",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "퍼포먼스 치어 더블 (팜·힙합·재즈)",
+    "team": "검증 예시 · 퍼포먼스 치어 더블 (팜·힙합·재즈)",
+    "score": 79.1,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "종목에 맞는 스타일의 수행도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "전체적인 움직임의 수행",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "종목 내 기술 및 움직임의 수행",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 수행 완성도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "동시수행",
+        "label": "일치성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "음악",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "무대구성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "움직임의 복잡함(다양성)",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "기술의 난이도",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 4.0,
+        "max": 5,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "안무 및 음악",
+        "score": 4.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "8267b006066554ad71233a2da878dab89145f2bca53b1ed2130834d8ad7545bb": {
+    "id": "8267b006066554ad71233a2da878dab89145f2bca53b1ed2130834d8ad7545bb",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "team": "검증 예시 · 퍼포먼스 치어 싱글 (팜·힙합·재즈)",
+    "score": 79.1,
+    "scored_max": 95.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "기술의 실행",
+        "score": 15.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "움직임의 강도",
+        "score": 15.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무",
+        "score": 15.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "난이도",
+        "score": 15.8,
+        "max": 20,
+        "ref": null
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 11.9,
+        "max": 15,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 팔 동작 변화, 하체 동작 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "음악 및 안무",
+        "score": 4.0,
+        "max": 5,
+        "ref": true,
+        "basis": "AI 추정 근거 · 가사·의상 중 확인 가능한 연령 적합성 지표"
+      }
+    ]
+  },
+  "cbc55789bc45cbf9387307fc61afc45b4bcbdc42487dcf97992be9944ea6b43a": {
+    "id": "cbc55789bc45cbf9387307fc61afc45b4bcbdc42487dcf97992be9944ea6b43a",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "액션 치어 Level 1",
+    "team": "검증 예시 · 액션 치어 Level 1",
+    "score": 79.9,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 12.2,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 12.2,
+        "max": 15,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 7.9,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 7.9,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "61d51ec73219549b1a199953d5931ea0c306123af38d9daf0bdbe98e84e2bb27": {
+    "id": "61d51ec73219549b1a199953d5931ea0c306123af38d9daf0bdbe98e84e2bb27",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "액션 치어 Level 2·3",
+    "team": "검증 예시 · 액션 치어 Level 2·3",
+    "score": 79.0,
+    "scored_max": 80.0,
+    "items": [
+      {
+        "section": "기술",
+        "label": "상체 동작의 수행",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "하체 동작의 수행",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "기술",
+        "label": "기술 수행력",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "퍼포먼스 (에프터모션)",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "대형변화의 조화",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그룹수행",
+        "label": "공간구성",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 창의성",
+        "score": 7.9,
+        "max": 10,
+        "ref": true
+      },
+      {
+        "section": "안무",
+        "label": "안무의 정확성과 음악의 조화",
+        "score": 7.9,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "안무",
+        "label": "안무의 표현",
+        "score": 7.9,
+        "max": 10,
+        "ref": true,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 시각적 구성 변화"
+      },
+      {
+        "section": "종합성",
+        "label": "전체적 효과",
+        "score": 7.9,
+        "max": 10,
+        "ref": null,
+        "basis": "AI 추정 근거 · 쇼맨십 추정, 가사·의상 중 확인 가능한 연령 적합성 지표, 시각적 구성 변화"
+      }
+    ]
+  },
+  "e027402367c49ecf061c7d0fdb47e527101b2478ed6946ed2326b32d0159e68a": {
+    "id": "e027402367c49ecf061c7d0fdb47e527101b2478ed6946ed2326b32d0159e68a",
+    "competition": "시스템 검증 · 모의 점수 (실제 경기 아님)",
+    "division": "퍼포먼스 치어 레벨인증 (연수원 개인 인증)",
+    "team": "검증 예시 · 퍼포먼스 치어 레벨인증 (연수원 개인 인증)",
+    "score": 67.0,
+    "scored_max": 100.0,
+    "items": [
+      {
+        "section": "턴",
+        "label": "기술의 실행",
+        "score": 4.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "턴",
+        "label": "움직임의 강도",
+        "score": 4.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "발란스",
+        "label": "기술의 실행",
+        "score": 5.5,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "발란스",
+        "label": "움직임의 강도",
+        "score": 5.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "점프&립",
+        "label": "기술의 실행",
+        "score": 6.4,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "점프&립",
+        "label": "움직임의 강도",
+        "score": 7.0,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "킥",
+        "label": "기술의 실행",
+        "score": 7.3,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "킥",
+        "label": "움직임의 강도",
+        "score": 8.6,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그 외 기술",
+        "label": "기술의 실행",
+        "score": 8.2,
+        "max": 10,
+        "ref": null
+      },
+      {
+        "section": "그 외 기술",
+        "label": "움직임의 강도",
+        "score": 10.0,
+        "max": 10,
+        "ref": null
+      }
+    ]
   }
 }
