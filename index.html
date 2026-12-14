@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KCA · 대회 결과</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:900px;padding:32px 20px;color:#282624;font:16px/1.55 Inter,system-ui,sans-serif}
+header{border-bottom:1px solid #e5e2db;padding-bottom:18px}h1{font-size:clamp(32px,6vw,46px);font-weight:500;margin:8px 0}label{display:block;margin-top:16px}select{width:100%;max-width:440px;font:inherit;padding:8px;background:white;border:1px solid #777;border-radius:8px}
+details{margin:8px 0;padding:12px 16px;background:#fbfaf9;border-radius:12px}summary{cursor:pointer;font-weight:600;overflow-wrap:anywhere}li{margin:6px 0}#status{color:#555}
+</style><header>KCA 치어리딩<h1>대회 결과</h1></header>
+<label>대회 선택 <select id="comp" disabled></select></label><p id="status" role="status">결과를 불러오는 중입니다.</p><main></main>
+<script>
+const select=document.querySelector('select'), main=document.querySelector('main'), statusLine=document.querySelector('#status');
+let results=[], previous;
+function node(tag,text){const element=document.createElement(tag);element.textContent=text;return element}
+function render(){
+ main.replaceChildren();
+ const rows=results.filter(row=>row.competition===select.value);
+ for(const division of new Set(rows.map(row=>row.division))){
+  main.append(node('h2',division));
+  const teams=rows.filter(row=>row.division===division).sort((a,b)=>(b.score??-1)-(a.score??-1));
+  for(const row of teams){
+   const details=document.createElement('details');
+   details.append(node('summary',row.team+' · '+(row.score==null?'총점 산출 보류':row.score.toFixed(1)+'점')));
+   details.append(node('p','AI 환산 점수 · 측정 배점 '+(row.scored_max??0)+'점 기준'));
+   const list=document.createElement('ul');
+   for(const item of row.items)list.append(node('li',[item.section,item.label].filter(Boolean).join(' · ')+' — '+(item.score==null?'판단 불가':item.score+' / '+item.max)+(item.ref?' (참고)':'')));
+   details.append(list);main.append(details);
+  }
+ }
+}
+async function refresh(){
+ try{
+  const response=await fetch('results.json',{cache:'no-store'});if(!response.ok)throw Error();
+  const raw=await response.text(),data=JSON.parse(raw);
+  if(previous!==raw){
+   const chosen=select.value;results=Object.values(data);
+   select.replaceChildren(...Array.from(new Set(results.map(row=>row.competition)),name=>new Option(name,name)));
+   if(results.some(row=>row.competition===chosen))select.value=chosen;
+   select.disabled=!results.length;render();previous=raw;
+  }
+  statusLine.textContent=results.length?'팀을 선택하면 심사 항목별 AI 점수를 볼 수 있습니다.':'아직 발표된 경기 결과가 없습니다.';
+ }catch{statusLine.textContent='결과를 불러오지 못했습니다. 잠시 후 다시 연결합니다.'}
+ setTimeout(refresh,30000);
+}
+select.onchange=render;refresh();
+</script></html>
